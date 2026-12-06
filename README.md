@@ -2,6 +2,10 @@
 
 **Innovation Beyond Limits** — cybersecurity awareness, AI projects and open-source tools by Akash Kumar (Master Creox), BCA Cybersecurity student at JAIN College.
 
+## Live website
+
+**[master-creox.github.io/CreoX-labs](https://master-creox.github.io/CreoX-labs/)** — safety-tip library, learning guides, games and projects, hosted free on GitHub Pages from this repo.
+
 ## What is CreoX Tech Labs?
 
 - **YouTube channel** — CreoX Tech Labs: tech and cybersecurity Shorts
